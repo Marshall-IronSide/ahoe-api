@@ -17,4 +17,4 @@ EXPOSE 10000
 
 # On every start: create/update the database tables, then run the API.
 # Render gives the port in the PORT variable.
-CMD ["sh", "-c", "php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=${PORT:-10000}"]
+CMD ["sh", "-c", "php artisan migrate --force && php artisan serve --no-reload --host=0.0.0.0 --port=${PORT:-10000}"]
